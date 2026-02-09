@@ -1,0 +1,198 @@
+:root {
+    --chocolate-brown: #5c3c2e;
+    --dark-chocolate: #3e2723;
+    --milk-chocolate: #7b5b4e;
+    --caramel-light: #f5deb3;
+    --vanilla-cream: #fffaf0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(135deg, var(--caramel-light), var(--vanilla-cream));
+    color: var(--dark-chocolate);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border-bottom: 1px dashed rgba(0,0,0,0.2);
+}
+
+h1 { 
+    font-size: 2.8rem; 
+    color: var(--chocolate-brown); 
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.7); 
+}
+
+h2 {
+    font-size: 2.2rem;
+    color: var(--dark-chocolate);
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.shayari { 
+    font-style: italic; 
+    font-size: 1.3rem; 
+    max-width: 600px; 
+    line-height: 1.7;
+    background: rgba(255,255,255,0.7); 
+    padding: 30px; 
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    background: var(--chocolate-brown);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    margin-top: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+button:hover { 
+    transform: translateY(-2px) scale(1.05); 
+    background-color: var(--dark-chocolate);
+}
+
+.fade-in { opacity: 0; transition: opacity 2s ease-in; }
+.visible { opacity: 1; }
+
+.falling-chocolates {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Chocolate Bar Styles */
+#chocolate-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cubes per row */
+    gap: 10px;
+    width: 350px; /* Adjust width as needed */
+    background-color: var(--dark-chocolate);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    margin: 30px auto;
+}
+
+.chocolate-cube {
+    width: 70px; /* Size of each cube */
+    height: 70px;
+    background-color: var(--milk-chocolate);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+    color: rgba(255,255,255,0.7); /* For the initial '🍫' icon */
+}
+
+.chocolate-cube:hover {
+    transform: scale(1.05);
+    background-color: var(--chocolate-brown);
+}
+
+.chocolate-cube.opened {
+    background-color: var(--chocolate-brown); /* Darker when opened */
+    cursor: default;
+}
+
+/* Note Pop-up */
+.note-popup {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.note-content {
+    background-color: var(--vanilla-cream);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 80%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    font-size: 1.3rem;
+    color: var(--dark-chocolate);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--chocolate-brown);
+}
+.close-btn:hover {
+    color: var(--dark-chocolate);
+}
+
+/* Final Section */
+.final-section {
+    background: linear-gradient(135deg, var(--chocolate-brown), var(--milk-chocolate));
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.final-section h1 {
+    color: var(--vanilla-cream);
+    font-size: 3.5rem;
+}
+.final-message {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--caramel-light);
+}
+.love-you-text {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: #ffccdd; /* A sweet pink */
+    animation: pulse 1.5s infinite;
+}
+.chocolate-icon {
+    font-size: 4rem;
+    margin-top: 30px;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Day Special - Yashika</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="falling-chocolates" id="chocolateBackground"></div>
+
+<section class="section" id="sec1">
+    <h1 class="fade-in" id="welcomeText">Hi Yashika jii... 🍫</h1>
+    <p class="fade-in" id="subText">Today is Chocolate Day, aur maine aapke liye ek special treat banai hai.</p>
+    <button onclick="scrollToNext('sec2')">Chocolate Khane Ke Liye Click Kijiye!</button>
+</section>
+
+<section class="section" id="sec2">
+    <h2>Aapki Special Chocolate Bar!</h2>
+    <p>Har ek cube mein aapke liye ek pyaara message hai. Sabko tap karke dekhiye!</p>
+    <div id="chocolate-bar">
+        </div>
+    <p id="cubes-opened-message" style="margin-top: 20px; font-size: 1.1rem;"></p>
+    <button id="nextSectionBtn" onclick="scrollToNext('sec3')" style="display:none; margin-top: 30px;">Aur bhi hai...</button>
+</section>
+
+<section class="section" id="sec3">
+    <h2>Meri Chahat...</h2>
+    <div class="shayari">
+        "You’re the only thing I love <br>
+        more than chocolate. <br>
+        And that’s saying a lot!"
+    </div>
+    <button onclick="scrollToNext('sec4')">Aakhri Surprise!</button>
+</section>
+
+<section class="section final-section" id="sec4">
+    <h1>Happy Chocolate Day, Yashika!</h1>
+    <p class="final-message">Tum meri zindagi ki sabse pyari aur meethi chocolate ho.</p>
+    <p class="love-you-text">I Love You, My Sweetheart! ❤️</p>
+    <div class="chocolate-icon">🍫💖</div>
+</section>
+
+<div id="note-popup" class="note-popup">
+    <div class="note-content">
+        <span class="close-btn" onclick="closeNotePopup()">&times;</span>
+        <p id="note-text"></p>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
